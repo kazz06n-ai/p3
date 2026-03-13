@@ -1,0 +1,7 @@
+{
+  "name": "BatchMind",
+  "description": "AI-powered academic OS built for your entire batch. Features AI Note Summaries, Skip-Safe AI, Exam Predictor, Voice AI Tutor, Batch Vault, Marks Tracker, Study Planner, and Live Attendance Tracker.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
